@@ -9,16 +9,16 @@
 </head>
 <body>
   <header>
-    <nav class="navbar navbar-expand-md bg-primary" data-bs-theme="dark" aria-label="Navigation principale">
+    <nav class="navbar navbar-expand-md bg-primary" data-bs-theme="dark">
       <div class="container">
         <a class="navbar-brand" href="index.html">Prêt de matériel</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir ou fermer le menu">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="menu">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item"><a class="nav-link" href="liste.html">Équipements</a></li>
-            <li class="nav-item"><a class="nav-link active" aria-current="page" href="formulaire.html">Nouveau prêt</a></li>
+            <li class="nav-item"><a class="nav-link active" href="formulaire.html">Nouveau prêt</a></li>
           </ul>
         </div>
       </div>
@@ -42,8 +42,8 @@
         <label class="form-label" for="equipement">Équipement</label>
         <select class="form-select" id="equipement" name="equipement">
           <option value="VP-001">Vidéoprojecteur</option>
-          <option value="PC-001" disabled>Ordinateur portable (prêté)</option>
-          <option value="AP-001" disabled>Appareil photo (en panne)</option>
+          <option value="PC-001">Ordinateur portable</option>
+          <option value="AP-001">Appareil photo</option>
           <option value="EN-001">Enceinte portable</option>
         </select>
       </div>

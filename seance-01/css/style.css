@@ -1,22 +1,14 @@
-/* Défi B : charte ITU (bleu #222E76, vert #76B729).
-   Ce fichier est chargé après Bootstrap : à spécificité égale, il l'emporte. */
-
 :root {
   --bs-primary: #222e76;
-  --bs-primary-rgb: 34, 46, 118;        /* utilisé par .bg-primary */
-  --bs-link-color-rgb: 34, 46, 118;
-  --bs-link-hover-color-rgb: 24, 33, 86;
-  --bs-warning-rgb: 253, 126, 20;       /* pastille « Prêté » : orange, le warning d'origine est jaune */
+  --bs-primary-rgb: 34, 46, 118;
+  --bs-warning-rgb: 253, 126, 20;
 }
 
-/* Les boutons ont leurs propres variables : changer --bs-primary ne suffit pas. */
 .btn-primary {
   --bs-btn-bg: #222e76;
   --bs-btn-border-color: #222e76;
   --bs-btn-hover-bg: #182156;
   --bs-btn-hover-border-color: #182156;
-  --bs-btn-active-bg: #182156;
-  --bs-btn-active-border-color: #182156;
 }
 
 .btn-outline-primary {
@@ -24,11 +16,8 @@
   --bs-btn-border-color: #222e76;
   --bs-btn-hover-bg: #222e76;
   --bs-btn-hover-border-color: #222e76;
-  --bs-btn-active-bg: #222e76;
-  --bs-btn-active-border-color: #222e76;
 }
 
-/* Le vert sert d'accent : du texte blanc sur ce vert serait peu lisible. */
 .navbar {
   border-bottom: 4px solid #76b729;
 }
