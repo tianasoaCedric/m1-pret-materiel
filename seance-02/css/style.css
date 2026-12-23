@@ -1,0 +1,23 @@
+:root {
+  --bs-primary: #222e76;
+  --bs-primary-rgb: 34, 46, 118;
+  --bs-warning-rgb: 253, 126, 20;
+}
+
+.btn-primary {
+  --bs-btn-bg: #222e76;
+  --bs-btn-border-color: #222e76;
+  --bs-btn-hover-bg: #182156;
+  --bs-btn-hover-border-color: #182156;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #222e76;
+  --bs-btn-border-color: #222e76;
+  --bs-btn-hover-bg: #222e76;
+  --bs-btn-hover-border-color: #222e76;
+}
+
+.navbar {
+  border-bottom: 4px solid #76b729;
+}
